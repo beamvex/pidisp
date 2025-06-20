@@ -1,0 +1,14 @@
+[package]
+name = "pidisp"
+version = "0.1.0"
+edition = "2021"
+description = "MHS35 TFT display controller for Raspberry Pi"
+authors = ["Your Name"]
+
+[dependencies]
+rppal = "0.14.1"  # For GPIO control
+embedded-graphics = "0.7.1"  # For graphics primitives
+embedded-hal = "0.2.7"  # Hardware abstraction layer
+linux-embedded-hal = "0.3.2"  # Linux implementation of embedded-hal
+log = "0.4.17"  # Logging support
+env_logger = "0.9.3"  # Logging implementation
